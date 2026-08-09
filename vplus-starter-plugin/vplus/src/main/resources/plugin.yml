@@ -1,0 +1,12 @@
+name: VPlus
+version: 1.0.0
+main: com.example.vplus.VPlusPlugin
+api-version: '1.21'
+author: You
+description: Vanilla+ custom weapons and enchants
+
+commands:
+  vgive:
+    description: Give yourself a custom VPlus weapon
+    usage: /vgive <weapon>
+    permission: vplus.give
